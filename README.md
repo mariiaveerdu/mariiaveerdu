@@ -1,16 +1,17 @@
-## Hi there 👋
+Hi! I'm Maria, Data & BI Engineer 👋
 
-<!--
-**mariiaveerdu/mariiaveerdu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I turn data into insights and reports that help teams make informed decisions.
 
-Here are some ideas to get you started:
+Specialties: **SQL, Pyhton, R, ETL, dbt, Snowflake, Data Modeling, Power BI**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+What I do?
+- Build efficient and scalable data pipelines
+- Design and model databases (star/snowflake schema)
+- Create interactive dashboards and actionable reports
+- Analyze data to generate insights that support business decisions
+
+Key Skills
+- **Languages:** SQL, Pyhton, R
+- **Data Engineering:** ETL, data pipelines, dbt, Snowflake, data modeling
+- **Visualization:** Power BI, Tableau, Matplotlib/Seaborn
+- **Analytics & BI:** KPIs, dashboards, reporting, data storytelling
